@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { fetchphotos, fetchvideos,fetchGifs} from '../API/mediaApi';
+import { fetchphotos, fetchvideos,fetchGifs} from '../API/mediapi';
 import { setLoading,setQuery,setError,setResults } from '../redux/features/searchSlice';
 import { useDispatch, useSelector } from 'react-redux';
 import ResultCard from './ResultCard';
